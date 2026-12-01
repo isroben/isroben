@@ -1,6 +1,5 @@
 <!-- Put this file as README.md in a repo named exactly like your GitHub username,
      and put profile.svg next to it. -->
-<img src="https://komarev.com/ghpvc/?username=isroben" width="1" height="1" alt="">
  
 <p align="center">
   <img src="./profile.svg" alt="roben@thapa — profile README" width="100%">
